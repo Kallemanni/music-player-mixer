@@ -1,3 +1,7 @@
+<img width="1746" height="957" alt="player" src="https://github.com/user-attachments/assets/7fab9288-7330-4f97-9834-3e9b0c8eb9ed" />
+
+
+
 # CD-Player mit Mixer (inoffizielles Fan-Projekt)
 
 > **Hinweis:** Dies ist ein inoffizielles Fan- und Lernprojekt. Es steht in keiner Verbindung zu
