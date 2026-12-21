@@ -1,0 +1,17 @@
+{
+  "name": "bc136",
+  "productName": "BC-1 x K.O.-sidekick",
+  "version": "1.0.0",
+  "description": "Zwei CD-Player und ein 2-Kanal-Mixer als Web- und Desktop-App (inoffizielles Fan-Projekt)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-packager . BC136 --platform=win32 --arch=x64 --out=dist --overwrite --icon=icon.ico --ignore=node_modules/.cache",
+    "build:linux": "electron-packager . BC136 --platform=linux --arch=x64 --out=dist --overwrite"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2"
+  },
+  "license": "MIT"
+}
