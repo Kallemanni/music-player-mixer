@@ -1,0 +1,47 @@
+name: Build
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            script: build:win
+            out: BC136-win32-x64
+            archive: BC136-Windows-x64.zip
+          - os: ubuntu-latest
+            script: build:linux
+            out: BC136-linux-x64
+            archive: BC136-Linux-x64.tar.gz
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run ${{ matrix.script }}
+      - name: Archiv (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: Compress-Archive -Path dist/${{ matrix.out }} -DestinationPath ${{ matrix.archive }}
+      - name: Archiv (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          printf '#!/bin/sh\ncd "$(dirname "$(readlink -f "$0")")"\nexec ./BC136 --no-sandbox "$@"\n' > dist/${{ matrix.out }}/BC136.sh
+          chmod +x dist/${{ matrix.out }}/BC136.sh dist/${{ matrix.out }}/BC136
+          tar -czf ${{ matrix.archive }} -C dist ${{ matrix.out }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.archive }}
+          path: ${{ matrix.archive }}
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: ${{ matrix.archive }}
