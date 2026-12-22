@@ -2,14 +2,14 @@
 
 
 
-# CD-Player mit Mixer (inoffizielles Fan-Projekt)
+# Musik-Player mit Mixer im Teenage Engineering Style (inoffizielles Fan-Projekt)
 
 > **Hinweis:** Dies ist ein inoffizielles Fan- und Lernprojekt. Es steht in keiner Verbindung zu
 > Teenage Engineering und wird von dort weder unterstützt noch empfohlen. „Teenage Engineering“,
 > „BC–1“, „K.O.–sidekick“ und „EP–136“ sind Bezeichnungen bzw. Marken des jeweiligen Rechteinhabers
 > und werden hier nur genannt, um die Inspiration zu benennen. Das Projekt enthält keine Fotos,
 > Logos, Schriften oder Handbuchtexte des Herstellers, alle Oberflächen sind selbst gezeichnet.
-> Nicht kommerziell. Teile des Codes wurden mit Hilfe einer KI (Claude von Anthropic) erstellt.
+> Nicht kommerziell. Teile des Codes wurden mit Hilfe von KI erstellt.
 
 Zwei CD-Player und ein 2-Kanal-Mixer in einer einzigen HTML-Datei, ohne Abhängigkeiten.
 Dazu eine Desktop-Hülle (Electron) für Windows und Linux. **Proof of Concept, wenig getestet.**
