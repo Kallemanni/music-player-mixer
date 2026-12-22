@@ -17,11 +17,12 @@ Dazu eine Desktop-Hülle (Electron) für Windows und Linux. **Proof of Concept, 
 ## Funktionen
 
 **Player (zweimal vorhanden)**
-- Ordner oder Dateien laden (MP3, FLAC, WAV, OGG, M4A, AAC, Opus), auch per Drag & Drop
+- Ordner oder Dateien laden (MP3, FLAC, WAV, OGG, M4A, AAC, Opus), besser per Drag & Drop
 - Cover aus dem Ordner oder aus den Datei-Tags, drehende CD
 - Track-Anwahl per Zifferblock, Lauf-/Restzeit, Repeat, Trackinfo
 - Drei CUE-Slots mit Loop-Aufnahme und Feinjustage des Startpunkts
 - Varispeed, Jog, Level, 5-Band-Equalizer, Effekte (Echo, Raum/Hall, Tape, Wide)
+- Weitere Funktionen via Tastatur (für bessere Handhabung und kombinierte Aktionen)
 
 **Mixer**
 - Gain, 3-Band-EQ und Fader pro Kanal, Volume, CUE-Vorhören
@@ -30,7 +31,7 @@ Dazu eine Desktop-Hülle (Electron) für Windows und Linux. **Proof of Concept, 
 - Hintergrundfarbe, Tastatursteuerung
 - Mod-Stick und Force Pad sind bisher nur Optik
 
-Eine Kurzanleitung steht in der App (Klick auf `DATA` am linken Player bzw. auf die helle
+Zwei Kurzanleitung stehen in der App (Klick auf `DATA` am linken Player bzw. auf die helle
 Karte im Mixer).
 
 ## Benutzen
@@ -38,6 +39,9 @@ Karte im Mixer).
 **Im Browser:** `index.html` öffnen. Für die Ausgabegeräte-Auswahl muss die Seite lokal oder über
 `https` laufen (zum Beispiel über GitHub Pages). Chrome/Brave fragen dafür einmalig nach dem
 Mikrofon (es wird nichts aufgenommen), Firefox bietet einen eigenen Dialog.
+
+Hier direkt testen: https://kallemanni.github.io/music-player-mixer/
+
 
 **Als Desktop-App:** Fertige Programme (falls vorhanden) unter „Releases“, oder selbst bauen.
 
@@ -61,7 +65,7 @@ Tag wie `v1.0.0` gepusht wird.
 - Loops springen per Suchlauf zurück, ein kurzer hörbarer Versatz ist möglich.
 - Die BPM-Erkennung ist eine Schätzung (am besten bei gleichmäßiger elektronischer Musik).
 - Varispeed ändert die Tonhöhe.
-- Echte Audio-CDs werden nicht gelesen, nur Dateien.
+- Echte Audio-CDs werden nicht gelesen, nur Dateien!
 
 ## Lizenz
 
